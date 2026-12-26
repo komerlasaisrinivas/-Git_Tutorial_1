@@ -21,3 +21,4 @@ This project is created to learn Git and GitHub practically.
 - Branch management
 - Merging
 - Working with GitHub
+- Learning Git and GitHub through practical exercises.
